@@ -1,3 +1,5 @@
+// PROJECT: Arduino Simple LED and Resistor
+
 void setup()
 {
   // put your setup code here, to run once:
